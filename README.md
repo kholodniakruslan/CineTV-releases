@@ -23,6 +23,7 @@
 | Windows | 1.14.1 | [установщик (.exe)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/windows-v1.14.1/CineTV-Setup-1.14.1.exe) · [portable (.zip)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/windows-v1.14.1/CineTV-Portable-1.14.1.zip) |
 | macOS | 1.14.1 | [Apple Silicon (.dmg)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/macos-v1.14.1/CineTV-1.14.1-macos-arm64.dmg) · [Intel (.dmg)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/macos-v1.14.1/CineTV-1.14.1-macos-x64.dmg) |
 | Linux (Debian 13, x64) | 1.14.1 | [пакет (.deb)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/linux-v1.14.1/CineTV-1.14.1-linux-x64.deb) |
+| Samsung TV (Tizen 2.3+, 2015 и новее) | 1.0.0 | [приложение (.wgt, без подписи)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/tizen-v1.0.0/CineTV-1.0.0-tizen.wgt) · [ретранслятор для ПК (.mjs)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/tizen-v1.0.0/CineTV-Relay-1.0.0.mjs) |
 
 Все версии и заметки к ним: [страница релизов](https://github.com/kholodniakruslan/CineTV-releases/releases).
 <!-- downloads:end -->
