@@ -36,6 +36,7 @@
 | 💻 | **Windows** | Windows 10 и новее, 64-бит, мышь и клавиатура | [Читать](windows/README.md) |
 | 🍎 | **macOS** | macOS 12 и новее, Apple Silicon или Intel | [Читать](macos/README.md) |
 | 🐧 | **Linux** | Debian 13, 64-бит (x64), мышь и клавиатура | Скачайте `.deb` из таблицы выше и выполните `sudo apt install ./CineTV-X.Y.Z-linux-x64.deb`; приложение само не обновляется, новую версию ставьте поверх старой |
+| 📺 | **Samsung TV** | Tizen 2.3+ (модели 2015 года и новее), пульт; ставится с компьютера, Android или iPhone через Apps2Samsung | [Читать](#установка-на-телевизор-samsung) |
 
 ---
 
