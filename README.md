@@ -18,7 +18,7 @@
 
 | Платформа | Версия | Файлы |
 |---|---|---|
-| Android TV | 1.14.1 | [arm64-v8a (почти всем)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/android-v1.14.1/CineTV-1.14.1-arm64-v8a.apk) · [armeabi-v7a (старые 32-битные)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/android-v1.14.1/CineTV-1.14.1-armeabi-v7a.apk) |
+| Android TV | 1.15.0 | [arm64-v8a (почти всем)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/android-v1.15.0/CineTV-1.15.0-arm64-v8a.apk) · [armeabi-v7a (старые 32-битные)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/android-v1.15.0/CineTV-1.15.0-armeabi-v7a.apk) |
 | Android TV 5.1+ (старые ТВ) | 1.15.0 | [armeabi-v7a (32-битные ТВ)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/android-legacy-v1.15.0/CineTV-Legacy-1.15.0-armeabi-v7a.apk) |
 | Windows | 1.15.0 | [установщик (.exe)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/windows-v1.15.0/CineTV-Setup-1.15.0.exe) · [portable (.zip)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/windows-v1.15.0/CineTV-Portable-1.15.0.zip) |
 | macOS | 1.14.1 | [Apple Silicon (.dmg)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/macos-v1.14.1/CineTV-1.14.1-macos-arm64.dmg) · [Intel (.dmg)](https://github.com/kholodniakruslan/CineTV-releases/releases/download/macos-v1.14.1/CineTV-1.14.1-macos-x64.dmg) |
